@@ -14,33 +14,38 @@ Mi piace capire a fondo i problemi, confrontare metodi e verificare le soluzioni
 
 ## 🛠️ Competenze tecniche
 
-### 💻 Programmazione e strumenti
+### 💻 Linguaggi di programmazione
 
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![JASP](https://img.shields.io/badge/JASP-5C4B8A?style=for-the-badge)
+[![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)](https://www.mathworks.com/products/matlab.html)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)](https://www.r-project.org/)
 
 **MATLAB** — avanzato  
-**Python** — intermedio, con esperienza in MNE-Python  
-**R** — conoscenze di base   
+**Python** — intermedio  
+**R** — conoscenze di base
+
+### 🧰 Software e librerie scientifiche
+
+[![MNE-Python](https://img.shields.io/badge/MNE--Python-2A7F62?style=for-the-badge)](https://mne.tools/stable/)
+[![EEGLAB](https://img.shields.io/badge/EEGLAB-0076A8?style=for-the-badge)](https://sccn.ucsd.edu/eeglab/)
+[![JASP](https://img.shields.io/badge/JASP-5C4B8A?style=for-the-badge)](https://jasp-stats.org/)
+
+**MNE-Python ed EEGLAB** — elaborazione di segnali EEG  
 **JASP** — analisi statistica
 
-### 🧠 Segnali e dati biomedicali
+### 📊 Analisi dei dati e modellazione
 
-- Preprocessing EEG e valutazione dei parametri di elaborazione
-- Estrazione di caratteristiche EEG a riposo e analisi dei potenziali evento-correlati (ERP)
-- Analisi tempo-frequenza e decomposizione EMD
-- Classificazione e machine learning applicati a dati biomedicali
-- Valutazione delle prestazioni e confronto con annotazioni di esperti
+- Elaborazione di segnali e immagini biomedicali
+- Analisi statistica e interpretazione dei dati sperimentali
+- Machine learning e valutazione dei modelli
+- Modellazione e simulazione di sistemi fisiologici
 
-### 🔬 Neuroimaging e statistica
+### ⚙️ Ingegneria biomedica
 
-- Analisi della connettività funzionale fMRI
-- Analisi delle reti cerebrali mediante teoria dei grafi
-- Ricostruzione tomografica ottica da dati fNIRS
-- Analisi della lateralizzazione di misure PET
-- Test statistici, modelli multivariati e correzione per confronti multipli
+- Strumentazione biomedica, sensori e acquisizione dati
+- Fondamenti di elettronica e sistemi di controllo
+- Biomeccanica e biomateriali
+- Valutazione della qualità delle misure e dei risultati sperimentali
 
 ---
 
