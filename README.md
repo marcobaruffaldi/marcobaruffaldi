@@ -1,10 +1,10 @@
 # Ciao, sono Marco! 👋
 
-### Bioingegneria per le Neuroscienze | Segnali biomedicali | Neuroimaging
+### Bioingegneria per le Neuroscienze 
 
 Sono un **ingegnere biomedico**, laureato magistrale in **Bioingegneria per le Neuroscienze all’Università di Padova**.
 
-Il mio percorso comprende l’**elaborazione di segnali biomedicali**, l’**analisi statistica** e lo studio di dati **EEG, fMRI, fNIRS e PET**. Ho svolto un’esperienza Erasmus+ e una tesi sperimentale presso il **Neurorehabilitation and Brain Research Group della Universitat Politècnica de València**.
+Il mio percorso comprende l’**elaborazione di segnali biomedicali**, l’**analisi statistica** e lo studio di dati **EEG, fMRI, fNIRS e PET**. Ho svolto un’esperienza Erasmus+ e una tesi sperimentale presso l **Universitat Politècnica de València**.
 
 Mi piace capire a fondo i problemi, confrontare metodi e verificare le soluzioni sui dati. Il mio obiettivo è contribuire allo sviluppo e all’applicazione di tecnologie utili nella pratica clinica, collaborando con chi le progetta e con chi le usa.
 
@@ -23,7 +23,7 @@ Mi piace capire a fondo i problemi, confrontare metodi e verificare le soluzioni
 
 **MATLAB** — avanzato  
 **Python** — intermedio, con esperienza in MNE-Python  
-**R** — conoscenze di base e utilizzo per analisi statistiche  
+**R** — conoscenze di base   
 **JASP** — analisi statistica
 
 ### 🧠 Segnali e dati biomedicali
@@ -59,7 +59,7 @@ L’attività ha compreso:
 - Estrazione di caratteristiche EEG a riposo e di **ERP**
 - Analisi statistica in **R** e interpretazione dei confronti prima e dopo il neurofeedback
 
-📄 **Tesi magistrale:**
+📄 **Titolo:**
 
 *Effects of Neurofeedback on the Rehabilitation of Attention Deficits in Acquired Brain Injury: An EEG-Based Analysis*
 
@@ -77,7 +77,7 @@ Conseguita il **3 dicembre 2026** — **109/110**
 
 **Universitat Politècnica de València | settembre 2025 – luglio 2026**
 
-Un semestre di esami e un semestre dedicato alla tesi sperimentale presso il gruppo NRHB.
+Un semestre di esami e un semestre dedicato alla tesi sperimentale.
 
 ### Laurea triennale in Ingegneria Biomedica
 
