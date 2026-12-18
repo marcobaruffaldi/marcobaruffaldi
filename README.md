@@ -19,10 +19,12 @@ Mi piace capire a fondo i problemi, confrontare metodi e verificare le soluzioni
 [![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)](https://www.mathworks.com/products/matlab.html)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)](https://www.r-project.org/)
+[![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)](https://en.cppreference.com/w/c)
 
 **MATLAB** — avanzato  
 **Python** — intermedio  
-**R** — conoscenze di base
+**R** — conoscenze di base  
+**C** — conoscenze di base
 
 ### 🧰 Software e librerie scientifiche
 
